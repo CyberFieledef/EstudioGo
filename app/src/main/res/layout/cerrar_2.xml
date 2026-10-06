@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000820">
+
+    <View
+        android:id="@+id/view43"
+        android:layout_width="359dp"
+        android:layout_height="247dp"
+        android:background="@drawable/bg_rounded_box"
+        tools:layout_editor_absoluteX="26dp"
+        tools:layout_editor_absoluteY="334dp" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="287dp"
+        android:layout_height="32dp"
+        android:gravity="center"
+        android:text="Tu progreso quedarán guardados en tu cuenta."
+        android:textColor="#D1D1D1"
+        tools:layout_editor_absoluteX="62dp"
+        tools:layout_editor_absoluteY="460dp" />
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="¿Cerrar Sesión?"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="133dp"
+        tools:layout_editor_absoluteY="433dp" />
+
+    <Button
+        android:id="@+id/button5"
+        android:layout_width="106dp"
+        android:layout_height="30dp"
+        android:background="#FF0000"
+        android:text="Si, Salir"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        tools:layout_editor_absoluteX="212dp"
+        tools:layout_editor_absoluteY="512dp" />
+
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="106dp"
+        android:layout_height="30dp"
+        android:background="#0C2819"
+        android:text="Cancelar"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        tools:layout_editor_absoluteX="90dp"
+        tools:layout_editor_absoluteY="512dp" />
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="64dp"
+        android:layout_height="59dp"
+        android:background="@drawable/box13"
+        tools:layout_editor_absoluteX="173dp"
+        tools:layout_editor_absoluteY="360dp" />
+
+    <ImageView
+        android:id="@+id/imageView34"
+        android:layout_width="37dp"
+        android:layout_height="43dp"
+        android:src="@drawable/cerrar_sesion__1_"
+        tools:layout_editor_absoluteX="187dp"
+        tools:layout_editor_absoluteY="368dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
