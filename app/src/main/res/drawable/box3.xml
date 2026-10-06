@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFFFFF" /> <!-- Tu color de fondo -->
+    <corners android:radius="20dp" />  <!-- Ajusta el radio de las esquinas -->
+    <stroke
+        android:width="2dp"
+        android:color="#00081E" /> <!-- En este ejemplo, un borde blanco de 3dp -->
+</shape>

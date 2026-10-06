@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F291E">
+
+    <View
+        android:id="@+id/view45"
+        android:layout_width="100dp"
+        android:layout_height="97dp"
+        android:background="@drawable/box6"
+        tools:layout_editor_absoluteX="158dp"
+        tools:layout_editor_absoluteY="146dp" />
+
+    <View
+        android:id="@+id/view29"
+        android:layout_width="65dp"
+        android:layout_height="61dp"
+        android:background="@drawable/box5"
+        tools:layout_editor_absoluteX="176dp"
+        tools:layout_editor_absoluteY="1037dp" />
+
+    <TextView
+        android:id="@+id/textView41"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Progreso"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="292dp"
+        tools:layout_editor_absoluteY="1081dp" />
+
+    <ImageView
+        android:id="@+id/imageView28"
+        android:layout_width="58dp"
+        android:layout_height="45dp"
+        android:src="@drawable/libro"
+        tools:layout_editor_absoluteX="58dp"
+        tools:layout_editor_absoluteY="1037dp" />
+
+    <TextView
+        android:id="@+id/textView40"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Cuadernos"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="48dp"
+        tools:layout_editor_absoluteY="1082dp" />
+
+    <TextView
+        android:id="@+id/textView39"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="+"
+        android:textColor="#000000"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="199dp"
+        tools:layout_editor_absoluteY="1045dp" />
+
+    <ImageView
+        android:id="@+id/imageView27"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:src="@drawable/subir"
+        tools:layout_editor_absoluteX="302dp"
+        tools:layout_editor_absoluteY="1037dp" />
+
+    <View
+        android:id="@+id/view35"
+        android:layout_width="416dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="-2dp"
+        tools:layout_editor_absoluteY="1013dp" />
+
+    <View
+        android:id="@+id/view46"
+        android:layout_width="123dp"
+        android:layout_height="81dp"
+        android:background="@drawable/box14"
+        tools:layout_editor_absoluteX="147dp"
+        tools:layout_editor_absoluteY="365dp" />
+
+    <View
+        android:id="@+id/view30"
+        android:layout_width="378dp"
+        android:layout_height="242dp"
+        android:background="@drawable/box14"
+        tools:layout_editor_absoluteX="19dp"
+        tools:layout_editor_absoluteY="460dp" />
+
+    <View
+        android:id="@+id/view50"
+        android:layout_width="376dp"
+        android:layout_height="210dp"
+        android:background="@drawable/box13"
+        tools:layout_editor_absoluteX="21dp"
+        tools:layout_editor_absoluteY="717dp" />
+
+    <View
+        android:id="@+id/view54"
+        android:layout_width="376dp"
+        android:layout_height="210dp"
+        android:background="@drawable/box14"
+        tools:layout_editor_absoluteX="21dp"
+        tools:layout_editor_absoluteY="717dp" />
+
+    <View
+        android:id="@+id/view44"
+        android:layout_width="123dp"
+        android:layout_height="81dp"
+        android:background="@drawable/box14"
+        tools:layout_editor_absoluteX="276dp"
+        tools:layout_editor_absoluteY="365dp" />
+
+    <View
+        android:id="@+id/view47"
+        android:layout_width="123dp"
+        android:layout_height="81dp"
+        android:background="@drawable/box14"
+        tools:layout_editor_absoluteX="17dp"
+        tools:layout_editor_absoluteY="365dp" />
+
+    <View
+        android:id="@+id/view51"
+        android:layout_width="337dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="774dp" />
+
+    <View
+        android:id="@+id/view52"
+        android:layout_width="337dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="39dp"
+        tools:layout_editor_absoluteY="825dp" />
+
+    <View
+        android:id="@+id/view53"
+        android:layout_width="337dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="39dp"
+        tools:layout_editor_absoluteY="867dp" />
+
+    <View
+        android:id="@+id/view48"
+        android:layout_width="337dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="582dp" />
+
+    <View
+        android:id="@+id/view49"
+        android:layout_width="337dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="636dp" />
+
+    <TextView
+        android:id="@+id/textView49"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Cuenta"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="82dp"
+        tools:layout_editor_absoluteY="481dp" />
+
+    <TextView
+        android:id="@+id/textView69"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Preferencias "
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="82dp"
+        tools:layout_editor_absoluteY="735dp" />
+
+    <TextView
+        android:id="@+id/textView43"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Cuaderno"
+        android:textColor="#59CD9B"
+        android:textSize="14sp"
+        android:textStyle="normal"
+        tools:layout_editor_absoluteX="46dp"
+        tools:layout_editor_absoluteY="411dp" />
+
+    <TextView
+        android:id="@+id/textView63"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="********"
+        android:textColor="#59CD9B"
+        android:textSize="14sp"
+        android:textStyle="normal"
+        tools:layout_editor_absoluteX="39dp"
+        tools:layout_editor_absoluteY="662dp" />
+
+    <TextView
+        android:id="@+id/textView68"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="usuario@gmai.com"
+        android:textColor="#59CD9B"
+        android:textSize="12sp"
+        android:textStyle="normal"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="606dp" />
+
+    <TextView
+        android:id="@+id/textView65"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Usuario"
+        android:textColor="#59CD9B"
+        android:textSize="12sp"
+        android:textStyle="normal"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="549dp" />
+
+    <TextView
+        android:id="@+id/textView71"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Te avisamos a las 7:00 p. m. "
+        android:textColor="#59CD9B"
+        android:textSize="12sp"
+        android:textStyle="normal"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="800dp" />
+
+    <TextView
+        android:id="@+id/textView51"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Cartas"
+        android:textColor="#59CD9B"
+        android:textSize="14sp"
+        android:textStyle="normal"
+        tools:layout_editor_absoluteX="187dp"
+        tools:layout_editor_absoluteY="411dp" />
+
+    <TextView
+        android:id="@+id/textView59"
+        android:layout_width="87dp"
+        android:layout_height="21dp"
+        android:autoText="false"
+        android:text="Días de racha "
+        android:textColor="#59CD9B"
+        android:textSize="14sp"
+        android:textStyle="normal"
+        tools:gravity="center"
+        tools:layout_editor_absoluteX="293dp"
+        tools:layout_editor_absoluteY="411dp" />
+
+    <TextView
+        android:id="@+id/textView54"
+        android:layout_width="135dp"
+        android:layout_height="16dp"
+        android:autoText="false"
+        android:text="Nombre"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="533dp" />
+
+    <TextView
+        android:id="@+id/textView70"
+        android:layout_width="135dp"
+        android:layout_height="16dp"
+        android:autoText="false"
+        android:text="Recordatorio diario "
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="784dp" />
+
+    <TextView
+        android:id="@+id/textView72"
+        android:layout_width="160dp"
+        android:layout_height="16dp"
+        android:autoText="false"
+        android:text="Notificaciones de repaso "
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="837dp" />
+
+    <TextView
+        android:id="@+id/textView73"
+        android:layout_width="160dp"
+        android:layout_height="16dp"
+        android:autoText="false"
+        android:text="Modo oscuro"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="39dp"
+        tools:layout_editor_absoluteY="879dp" />
+
+    <TextView
+        android:id="@+id/textView64"
+        android:layout_width="135dp"
+        android:layout_height="16dp"
+        android:autoText="false"
+        android:text="Correo"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="590dp" />
+
+    <TextView
+        android:id="@+id/textView66"
+        android:layout_width="135dp"
+        android:layout_height="16dp"
+        android:autoText="false"
+        android:text="Correo"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="590dp" />
+
+    <TextView
+        android:id="@+id/textView67"
+        android:layout_width="135dp"
+        android:layout_height="16dp"
+        android:autoText="false"
+        android:text="Contraseña"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="39dp"
+        tools:layout_editor_absoluteY="646dp" />
+
+    <TextView
+        android:id="@+id/textView60"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="1"
+        android:textColor="#59CD9B"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="69dp"
+        tools:layout_editor_absoluteY="379dp" />
+
+    <TextView
+        android:id="@+id/textView61"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="24"
+        android:textColor="#59CD9B"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="195dp"
+        tools:layout_editor_absoluteY="379dp" />
+
+    <TextView
+        android:id="@+id/textView62"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="5"
+        android:textColor="#59CD9B"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="330dp"
+        tools:layout_editor_absoluteY="379dp" />
+
+    <Switch
+        android:id="@+id/switch4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#58CC9A"
+        tools:layout_editor_absoluteX="330dp"
+        tools:layout_editor_absoluteY="784dp" />
+
+    <Switch
+        android:id="@+id/switch6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#58CC9A"
+        tools:layout_editor_absoluteX="330dp"
+        tools:layout_editor_absoluteY="879dp" />
+
+    <Switch
+        android:id="@+id/switch7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#58CC9A"
+        tools:layout_editor_absoluteX="330dp"
+        tools:layout_editor_absoluteY="837dp" />
+
+    <View
+        android:id="@+id/view36"
+        android:layout_width="337dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="522dp" />
+
+    <View
+        android:id="@+id/view34"
+        android:layout_width="416dp"
+        android:layout_height="1dp"
+        android:background="@drawable/box10"
+        android:backgroundTint="#009966"
+        tools:layout_editor_absoluteX="-3dp"
+        tools:layout_editor_absoluteY="126dp" />
+
+    <TextView
+        android:id="@+id/textView36"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Usuario"
+        android:textColor="#FFFFFF"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="149dp"
+        tools:layout_editor_absoluteY="259dp" />
+
+    <TextView
+        android:id="@+id/textView35"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="usuario08@gmail.com "
+        android:textColor="#30CC95"
+        android:textSize="20sp"
+        android:textStyle="normal"
+        tools:layout_editor_absoluteX="104dp"
+        tools:layout_editor_absoluteY="304dp" />
+
+    <TextView
+        android:id="@+id/textView33"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="EstudioGO"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="204dp"
+        tools:layout_editor_absoluteY="50dp" />
+
+    <TextView
+        android:id="@+id/textView34"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:autoText="false"
+        android:text="Tus Cuadernos Inteligentes"
+        android:textColor="#347659"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="204dp"
+        tools:layout_editor_absoluteY="77dp" />
+
+    <View
+        android:id="@+id/view23"
+        android:layout_width="65dp"
+        android:layout_height="61dp"
+        android:background="@drawable/box5"
+        android:backgroundTint="#0DA874"
+        tools:layout_editor_absoluteX="119dp"
+        tools:layout_editor_absoluteY="42dp" />
+
+    <View
+        android:id="@+id/view24"
+        android:layout_width="65dp"
+        android:layout_height="61dp"
+        android:background="@drawable/box5"
+        android:backgroundTint="#006140"
+        tools:layout_editor_absoluteX="32dp"
+        tools:layout_editor_absoluteY="42dp" />
+
+    <ImageView
+        android:id="@+id/imageView23"
+        android:layout_width="41dp"
+        android:layout_height="43dp"
+        android:src="@drawable/sombrero_de_graduacion"
+        tools:layout_editor_absoluteX="132dp"
+        tools:layout_editor_absoluteY="50dp" />
+
+    <ImageView
+        android:id="@+id/imageView21"
+        android:layout_width="41dp"
+        android:layout_height="39dp"
+        android:src="@drawable/correcto22"
+        tools:layout_editor_absoluteX="45dp"
+        tools:layout_editor_absoluteY="54dp" />
+
+    <Button
+        android:id="@+id/button14"
+        android:layout_width="375dp"
+        android:layout_height="49dp"
+        android:backgroundTint="#FF0000"
+        android:text="Cerrar Sesión"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="21dp"
+        tools:layout_editor_absoluteY="934dp" />
+
+    <ImageView
+        android:id="@+id/imageView39"
+        android:layout_width="125dp"
+        android:layout_height="98dp"
+        android:src="@drawable/avatar"
+        tools:layout_editor_absoluteX="146dp"
+        tools:layout_editor_absoluteY="145dp" />
+
+    <ImageView
+        android:id="@+id/imageView40"
+        android:layout_width="33dp"
+        android:layout_height="30dp"
+        android:src="@drawable/usuario__2_"
+        tools:layout_editor_absoluteX="40dp"
+        tools:layout_editor_absoluteY="481dp" />
+
+    <ImageView
+        android:id="@+id/imageView41"
+        android:layout_width="30dp"
+        android:layout_height="25dp"
+        android:src="@drawable/preferencia"
+        tools:layout_editor_absoluteX="39dp"
+        tools:layout_editor_absoluteY="737dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
