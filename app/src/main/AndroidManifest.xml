@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <application
         android:allowBackup="true"
@@ -19,10 +20,24 @@
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity android:name=".ui.auth.RegisterActivity" />
+        <activity android:name=".ui.auth.RecoverPasswordActivity" />
+        <activity android:name=".ui.panel.HomeActivity" />
+        <activity android:name=".ui.panel.CreateNotebookActivity" />
+        <activity android:name=".ui.panel.NotebookDetailActivity" />
+        <activity android:name=".ui.panel.FlashcardsActivity" />
+        <activity android:name=".ui.panel.QuizActivity" />
+        <activity android:name=".ui.panel.ProfileActivity" />
+        <activity android:name=".ui.panel.ProgressActivity" />
+        <activity android:name=".ui.panel.ProfileMenuActivity" />
+        <activity android:name=".ui.panel.LogoutConfirmActivity" />
+        <activity
+            android:name=".ui.panel.ChatTutorActivity"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

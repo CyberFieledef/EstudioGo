@@ -1,0 +1,127 @@
+-- ==========================================================
+-- Base de datos corregida - Compatible con SQL Server 2005 / 2008
+-- ==========================================================
+
+-- 1. USUARIO
+CREATE TABLE dbo.usuario (
+    id            INT IDENTITY(1,1) NOT NULL,
+    nombre        NVARCHAR(100)     NOT NULL,
+    apellidos     NVARCHAR(150)     NOT NULL,
+    username      NVARCHAR(50)      NOT NULL,
+    email         NVARCHAR(150)     NOT NULL,
+    password_hash NVARCHAR(255)     NOT NULL,
+    creado_en     DATETIME          NOT NULL CONSTRAINT DF_usuario_creado_en DEFAULT GETDATE(),
+    CONSTRAINT PK_usuario PRIMARY KEY (id),
+    CONSTRAINT UQ_usuario_username UNIQUE (username),
+    CONSTRAINT UQ_usuario_email UNIQUE (email)
+);
+GO
+
+-- 2. CUADERNO (Un usuario tiene varios cuadernos)
+CREATE TABLE dbo.cuaderno (
+    id          INT IDENTITY(1,1) NOT NULL,
+    usuario_id  INT               NOT NULL,
+    nombre      NVARCHAR(150)     NOT NULL,
+    descripcion NVARCHAR(500)     NULL,
+    creado_en   DATETIME          NOT NULL CONSTRAINT DF_cuaderno_creado_en DEFAULT GETDATE(),
+    CONSTRAINT PK_cuaderno PRIMARY KEY (id),
+    CONSTRAINT FK_cuaderno_usuario FOREIGN KEY (usuario_id)
+        REFERENCES dbo.usuario (id) ON DELETE CASCADE
+);
+GO
+
+-- 3. MATERIAL (Conectado a cuaderno)
+CREATE TABLE dbo.material (
+    id          INT IDENTITY(1,1) NOT NULL,
+    cuaderno_id INT               NOT NULL,
+    tipo        NVARCHAR(50)      NOT NULL, -- Ej: 'PDF', 'VIDEO', 'TEXTO', 'IMAGEN'
+    uri         NVARCHAR(500)     NOT NULL,
+    creado_en   DATETIME          NOT NULL CONSTRAINT DF_material_creado_en DEFAULT GETDATE(),
+    CONSTRAINT PK_material PRIMARY KEY (id),
+    CONSTRAINT FK_material_cuaderno FOREIGN KEY (cuaderno_id)
+        REFERENCES dbo.cuaderno (id) ON DELETE CASCADE
+);
+GO
+
+-- 4. TEMA (Cada cuaderno tiene temas; la IA los separa por material)
+CREATE TABLE dbo.tema (
+    id           INT IDENTITY(1,1) NOT NULL,
+    cuaderno_id  INT               NOT NULL,
+    material_id  INT               NULL, -- Opcional: traza de qué material salió el tema
+    nombre       NVARCHAR(150)     NOT NULL,
+    resumen      NVARCHAR(MAX)     NULL,
+    puntos_clave NVARCHAR(MAX)     NULL,
+    creado_en    DATETIME          NOT NULL CONSTRAINT DF_tema_creado_en DEFAULT GETDATE(),
+    CONSTRAINT PK_tema PRIMARY KEY (id),
+    CONSTRAINT FK_tema_cuaderno FOREIGN KEY (cuaderno_id)
+        REFERENCES dbo.cuaderno (id) ON DELETE CASCADE,
+    CONSTRAINT FK_tema_material FOREIGN KEY (material_id)
+        REFERENCES dbo.material (id) ON DELETE NO ACTION
+);
+GO
+
+-- 5. FLASHCARD (Pertenece a un tema)
+CREATE TABLE dbo.flashcard (
+    id              INT IDENTITY(1,1) NOT NULL,
+    tema_id         INT               NOT NULL,
+    pregunta        NVARCHAR(MAX)     NOT NULL,
+    respuesta       NVARCHAR(MAX)     NOT NULL,
+    estado          NVARCHAR(30)      NOT NULL CONSTRAINT DF_flashcard_estado DEFAULT 'pendiente',
+    origen          NVARCHAR(50)      NULL, -- Ej: 'IA', 'MANUAL'
+    ultima_revision DATETIME          NULL,
+    creado_en       DATETIME          NOT NULL CONSTRAINT DF_flashcard_creado_en DEFAULT GETDATE(),
+    CONSTRAINT PK_flashcard PRIMARY KEY (id),
+    CONSTRAINT FK_flashcard_tema FOREIGN KEY (tema_id)
+        REFERENCES dbo.tema (id) ON DELETE CASCADE
+);
+GO
+
+-- 6. BANCO DE PREGUNTAS (Antes pregunta_examen; ahora pertenece a tema)
+CREATE TABLE dbo.banco_preguntas (
+    id        INT IDENTITY(1,1) NOT NULL,
+    tema_id   INT               NOT NULL,
+    enunciado NVARCHAR(MAX)     NOT NULL,
+    opcion_a  NVARCHAR(500)     NOT NULL,
+    opcion_b  NVARCHAR(500)     NOT NULL,
+    opcion_c  NVARCHAR(500)     NOT NULL,
+    correcta  CHAR(1)           NOT NULL,
+    origen    NVARCHAR(50)      NULL, -- Ej: 'IA', 'MANUAL'
+    creado_en DATETIME          NOT NULL CONSTRAINT DF_banco_preguntas_creado_en DEFAULT GETDATE(),
+    CONSTRAINT PK_banco_preguntas PRIMARY KEY (id),
+    CONSTRAINT CK_banco_preguntas_correcta CHECK (correcta IN ('A', 'B', 'C', 'a', 'b', 'c')),
+    CONSTRAINT FK_banco_preguntas_tema FOREIGN KEY (tema_id)
+        REFERENCES dbo.tema (id) ON DELETE CASCADE
+);
+GO
+
+-- 7. CUESTIONARIO (Incluye los campos de resultado: aciertos, total, fecha)
+CREATE TABLE dbo.cuestionario (
+    id        INT IDENTITY(1,1) NOT NULL,
+    tema_id   INT               NOT NULL,
+    titulo    NVARCHAR(150)     NOT NULL,
+    aciertos  INT               NOT NULL CONSTRAINT DF_cuestionario_aciertos DEFAULT 0,
+    total     INT               NOT NULL CONSTRAINT DF_cuestionario_total DEFAULT 10, -- Ej: 10, 20 o 30
+    fecha     DATETIME          NULL, -- Fecha en que se completó/evaluó
+    creado_en DATETIME          NOT NULL CONSTRAINT DF_cuestionario_creado_en DEFAULT GETDATE(),
+    CONSTRAINT PK_cuestionario PRIMARY KEY (id),
+    CONSTRAINT CK_cuestionario_total CHECK (total IN (10, 20, 30)),
+    CONSTRAINT FK_cuestionario_tema FOREIGN KEY (tema_id)
+        REFERENCES dbo.tema (id) ON DELETE CASCADE
+);
+GO
+
+-- 8. DETALLE DE CUESTIONARIO (Conecta cada cuestionario con las preguntas tomadas del banco)
+CREATE TABLE dbo.cuestionario_pregunta (
+    id                INT IDENTITY(1,1) NOT NULL,
+    cuestionario_id   INT               NOT NULL,
+    pregunta_id       INT               NOT NULL,
+    respuesta_usuario CHAR(1)           NULL,
+    es_correcta       BIT               NULL,
+    CONSTRAINT PK_cuestionario_pregunta PRIMARY KEY (id),
+    CONSTRAINT UQ_cuestionario_pregunta UNIQUE (cuestionario_id, pregunta_id),
+    CONSTRAINT FK_cp_cuestionario FOREIGN KEY (cuestionario_id)
+        REFERENCES dbo.cuestionario (id) ON DELETE CASCADE,
+    CONSTRAINT FK_cp_pregunta FOREIGN KEY (pregunta_id)
+        REFERENCES dbo.banco_preguntas (id) ON DELETE NO ACTION
+);
+GO

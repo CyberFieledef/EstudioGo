@@ -1,460 +1,204 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0F291E">
+    android:background="#0F291E"
+    android:orientation="vertical">
 
-    <ImageView
-        android:id="@+id/imageView27"
-        android:layout_width="44dp"
-        android:layout_height="44dp"
-        android:src="@drawable/subir"
-        tools:layout_editor_absoluteX="290dp"
-        tools:layout_editor_absoluteY="815dp" />
-
-    <View
-        android:id="@+id/view29"
-        android:layout_width="65dp"
-        android:layout_height="61dp"
-        android:background="@drawable/box5"
-        tools:layout_editor_absoluteX="173dp"
-        tools:layout_editor_absoluteY="815dp" />
-
-    <TextView
-        android:id="@+id/textView39"
-        android:layout_width="wrap_content"
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="+"
-        android:textColor="#000000"
-        android:textSize="34sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="196dp"
-        tools:layout_editor_absoluteY="823dp" />
+        android:background="#153829"
+        android:orientation="vertical"
+        android:padding="16dp">
 
-    <ImageView
-        android:id="@+id/imageView28"
-        android:layout_width="58dp"
-        android:layout_height="45dp"
-        android:src="@drawable/libro"
-        tools:layout_editor_absoluteX="55dp"
-        tools:layout_editor_absoluteY="815dp" />
+        <TextView
+            android:id="@+id/textView36"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mazo del Cuaderno"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
 
-    <TextView
-        android:id="@+id/textView40"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Cuadernos"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="45dp"
-        tools:layout_editor_absoluteY="860dp" />
+        <TextView
+            android:id="@+id/textView35"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Flashcards"
+            android:textColor="#30CC95"
+            android:textSize="13sp" />
+    </LinearLayout>
 
-    <TextView
-        android:id="@+id/textView41"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Progreso"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="280dp"
-        tools:layout_editor_absoluteY="859dp" />
+    <!-- Tabs internos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#0B1F16"
+        android:orientation="horizontal">
 
-    <View
-        android:id="@+id/view30"
-        android:layout_width="335dp"
-        android:layout_height="196dp"
-        android:background="@drawable/box9"
-        android:backgroundTint="#FFFDFD"
-        tools:layout_editor_absoluteX="38dp"
-        tools:layout_editor_absoluteY="429dp" />
+        <TextView
+            android:id="@+id/textView42"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Temas &amp; Resúmenes"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
 
-    <TextView
-        android:id="@+id/textView46"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Flashcards"
-        android:textColor="#0EB57C"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="220dp"
-        tools:layout_editor_absoluteY="343dp" />
+        <TextView
+            android:id="@+id/textView46"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Flashcards"
+            android:textColor="#30CC95"
+            android:textSize="13sp"
+            android:textStyle="bold" />
 
-    <TextView
-        android:id="@+id/textView42"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Temas & Resúmenes"
-        android:textColor="#3D846B"
-        android:textSize="12sp"
-        android:textStyle="normal"
-        tools:layout_editor_absoluteX="32dp"
-        tools:layout_editor_absoluteY="343dp" />
+        <TextView
+            android:id="@+id/textView58"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Test"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+    </LinearLayout>
 
-    <ImageView
-        android:id="@+id/imageView29"
-        android:layout_width="23dp"
-        android:layout_height="20dp"
-        android:src="@drawable/tema"
-        tools:layout_editor_absoluteX="-2dp"
-        tools:layout_editor_absoluteY="341dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
 
-    <TextView
-        android:id="@+id/textView58"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Test"
-        android:textColor="#3D856C"
-        android:textSize="12sp"
-        android:textStyle="normal"
-        tools:layout_editor_absoluteX="351dp"
-        tools:layout_editor_absoluteY="344dp" />
+        <TextView
+            android:id="@+id/textView48"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tarjeta 1 de 1"
+            android:textColor="#BCEAD5"
+            android:textSize="14sp" />
 
-    <ImageView
-        android:id="@+id/imageView30"
-        android:layout_width="19dp"
-        android:layout_height="18dp"
-        android:src="@drawable/tarjetas"
-        tools:layout_editor_absoluteX="192dp"
-        tools:layout_editor_absoluteY="344dp" />
+        <!-- Tarjeta interactiva -->
+        <LinearLayout
+            android:id="@+id/view33"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/box9"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp">
 
-    <ImageView
-        android:id="@+id/imageView38"
-        android:layout_width="20dp"
-        android:layout_height="19dp"
-        android:src="@drawable/dna_test"
-        tools:layout_editor_absoluteX="320dp"
-        tools:layout_editor_absoluteY="341dp" />
+            <TextView
+                android:id="@+id/textView52"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PREGUNTA"
+                android:textColor="#30CC95"
+                android:textSize="12sp"
+                android:textStyle="bold" />
 
-    <View
-        android:id="@+id/view32"
-        android:layout_width="416dp"
-        android:layout_height="1dp"
-        android:background="@drawable/box10"
-        android:backgroundTint="#009966"
-        tools:layout_editor_absoluteX="-3dp"
-        tools:layout_editor_absoluteY="378dp" />
+            <TextView
+                android:id="@+id/textView50"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="No hay flashcards en este tema."
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
 
-    <View
-        android:id="@+id/view33"
-        android:layout_width="416dp"
-        android:layout_height="1dp"
-        android:background="@drawable/box10"
-        android:backgroundTint="#009966"
-        tools:layout_editor_absoluteX="-2dp"
-        tools:layout_editor_absoluteY="327dp" />
+            <TextView
+                android:id="@+id/textView29"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Toca para girar"
+                android:textColor="#88B8A2"
+                android:textSize="12sp" />
+        </LinearLayout>
 
-    <TextView
-        android:id="@+id/textView48"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Mazo del Cuaderno"
-        android:textColor="#FFFFFF"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="36dp"
-        tools:layout_editor_absoluteY="395dp" />
+        <TextView
+            android:id="@+id/textView56"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="¿Dominas este concepto?"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
 
-    <View
-        android:id="@+id/view31"
-        android:layout_width="122dp"
-        android:layout_height="4dp"
-        android:background="@drawable/box10"
-        android:backgroundTint="#0EB67D"
-        tools:layout_editor_absoluteX="177dp"
-        tools:layout_editor_absoluteY="375dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
 
-    <View
-        android:id="@+id/view35"
-        android:layout_width="416dp"
-        android:layout_height="1dp"
-        android:background="@drawable/box10"
-        android:backgroundTint="#009966"
-        tools:layout_editor_absoluteX="-3dp"
-        tools:layout_editor_absoluteY="791dp" />
+            <Button
+                android:id="@+id/button10"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#E53935"
+                android:text="Dudo"
+                android:textColor="#FFFFFF" />
 
-    <View
-        android:id="@+id/view34"
-        android:layout_width="416dp"
-        android:layout_height="1dp"
-        android:background="@drawable/box10"
-        android:backgroundTint="#009966"
-        tools:layout_editor_absoluteX="-3dp"
-        tools:layout_editor_absoluteY="126dp" />
+            <Button
+                android:id="@+id/button12"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginHorizontal="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#FB8C00"
+                android:text="Repasar"
+                android:textColor="#FFFFFF" />
 
-    <TextView
-        android:id="@+id/textView36"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Anatomia Humana"
-        android:textColor="#FFFFFF"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="173dp"
-        tools:layout_editor_absoluteY="155dp" />
+            <Button
+                android:id="@+id/button11"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#30CC95"
+                android:text="Aprendido"
+                android:textColor="#0F291E" />
+        </LinearLayout>
+    </LinearLayout>
 
-    <View
-        android:id="@+id/view25"
-        android:layout_width="339dp"
+    <!-- Bottom Nav -->
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="56dp"
-        android:background="@drawable/box9"
-        tools:layout_editor_absoluteX="36dp"
-        tools:layout_editor_absoluteY="245dp" />
+        android:background="#0B1F16"
+        android:gravity="center"
+        android:orientation="horizontal">
 
-    <TextView
-        android:id="@+id/textView37"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Dominio de Estudio"
-        android:textColor="#30CC95"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="71dp"
-        tools:layout_editor_absoluteY="256dp" />
+        <TextView
+            android:id="@+id/textView40"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Cuadernos"
+            android:textColor="#FFFFFF" />
 
-    <TextView
-        android:id="@+id/textView56"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="¿Dominas este concepto?"
-        android:textColor="#33CF96"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="135dp"
-        tools:layout_editor_absoluteY="645dp" />
-
-    <TextView
-        android:id="@+id/textView52"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="PREGUNTA"
-        android:textColor="#00113A"
-        android:textSize="10sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="96dp"
-        tools:layout_editor_absoluteY="450dp" />
-
-    <TextView
-        android:id="@+id/textView29"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Toca para girar"
-        android:textColor="#00113A"
-        android:textSize="10sp"
-        android:textStyle="normal"
-        tools:layout_editor_absoluteX="254dp"
-        tools:layout_editor_absoluteY="450dp" />
-
-    <TextView
-        android:id="@+id/textView30"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="ESTUDIOGO FLASHCARDS"
-        android:textColor="#00113A"
-        android:textSize="8sp"
-        android:textStyle="normal"
-        tools:layout_editor_absoluteX="158dp"
-        tools:layout_editor_absoluteY="602dp" />
-
-    <View
-        android:id="@+id/view27"
-        android:layout_width="263dp"
-        android:layout_height="7dp"
-        android:background="@drawable/box5"
-        android:backgroundTint="#0D2C36"
-        tools:layout_editor_absoluteX="71dp"
-        tools:layout_editor_absoluteY="282dp" />
-
-    <View
-        android:id="@+id/view28"
-        android:layout_width="189dp"
-        android:layout_height="7dp"
-        android:background="@drawable/box10"
-        android:backgroundTint="#0EB67D"
-        tools:layout_editor_absoluteX="71dp"
-        tools:layout_editor_absoluteY="282dp" />
-
-    <TextView
-        android:id="@+id/textView38"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="75%"
-        android:textColor="#FFFFFF"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="311dp"
-        tools:layout_editor_absoluteY="256dp" />
-
-    <TextView
-        android:id="@+id/textView35"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="4 Temas - 24 Cartas"
-        android:textColor="#30CC95"
-        android:textSize="12sp"
-        android:textStyle="normal"
-        tools:layout_editor_absoluteX="201dp"
-        tools:layout_editor_absoluteY="181dp" />
-
-    <TextView
-        android:id="@+id/textView50"
-        android:layout_width="267dp"
-        android:layout_height="34dp"
-        android:autoText="false"
-        android:text="¿Cuál es la función principal de la Mielina?"
-        android:textAlignment="center"
-        android:textColor="#000000"
-        android:textSize="14sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="73dp"
-        tools:layout_editor_absoluteY="515dp" />
-
-    <View
-        android:id="@+id/view26"
-        android:layout_width="67dp"
-        android:layout_height="72dp"
-        android:background="@drawable/box10"
-        tools:layout_editor_absoluteX="78dp"
-        tools:layout_editor_absoluteY="142dp" />
-
-    <ImageView
-        android:id="@+id/imageView25"
-        android:layout_width="40dp"
-        android:layout_height="46dp"
-        android:src="@drawable/rompecabezas"
-        tools:layout_editor_absoluteX="92dp"
-        tools:layout_editor_absoluteY="155dp" />
-
-    <ImageView
-        android:id="@+id/imageView26"
-        android:layout_width="19dp"
-        android:layout_height="18dp"
-        android:src="@drawable/tarjetas"
-        tools:layout_editor_absoluteX="173dp"
-        tools:layout_editor_absoluteY="181dp" />
-
-    <TextView
-        android:id="@+id/textView33"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="EstudioGO"
-        android:textColor="#FFFFFF"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="204dp"
-        tools:layout_editor_absoluteY="50dp" />
-
-    <TextView
-        android:id="@+id/textView34"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:autoText="false"
-        android:text="Tus Cuadernos Inteligentes"
-        android:textColor="#347659"
-        android:textSize="14sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="204dp"
-        tools:layout_editor_absoluteY="77dp" />
-
-    <View
-        android:id="@+id/view23"
-        android:layout_width="65dp"
-        android:layout_height="61dp"
-        android:background="@drawable/box5"
-        tools:layout_editor_absoluteX="119dp"
-        tools:layout_editor_absoluteY="42dp" />
-
-    <View
-        android:id="@+id/view24"
-        android:layout_width="65dp"
-        android:layout_height="61dp"
-        android:background="@drawable/box5"
-        android:backgroundTint="#006140"
-        tools:layout_editor_absoluteX="32dp"
-        tools:layout_editor_absoluteY="42dp" />
-
-    <ImageView
-        android:id="@+id/imageView23"
-        android:layout_width="41dp"
-        android:layout_height="43dp"
-        android:src="@drawable/sombrero_de_graduacion"
-        tools:layout_editor_absoluteX="132dp"
-        tools:layout_editor_absoluteY="50dp" />
-
-    <ImageView
-        android:id="@+id/imageView17"
-        android:layout_width="23dp"
-        android:layout_height="27dp"
-        android:src="@drawable/preguntas_mas_frecuentes"
-        tools:layout_editor_absoluteX="62dp"
-        tools:layout_editor_absoluteY="444dp" />
-
-    <ImageView
-        android:id="@+id/imageView20"
-        android:layout_width="22dp"
-        android:layout_height="24dp"
-        android:src="@drawable/actualizar"
-        tools:layout_editor_absoluteX="329dp"
-        tools:layout_editor_absoluteY="444dp" />
-
-    <Button
-        android:id="@+id/button10"
-        android:layout_width="94dp"
-        android:layout_height="41dp"
-        android:backgroundTint="#3B3F1A"
-        android:text="Dudo"
-        android:textColor="#FFFFFF"
-        android:textSize="10sp"
-        tools:layout_editor_absoluteX="158dp"
-        tools:layout_editor_absoluteY="668dp" />
-
-    <Button
-        android:id="@+id/button11"
-        android:layout_width="94dp"
-        android:layout_height="41dp"
-        android:backgroundTint="#0E4431"
-        android:text="Aprendido"
-        android:textColor="#FFFFFF"
-        android:textSize="10sp"
-        tools:layout_editor_absoluteX="254dp"
-        tools:layout_editor_absoluteY="668dp" />
-
-    <Button
-        android:id="@+id/button12"
-        android:layout_width="94dp"
-        android:layout_height="41dp"
-        android:backgroundTint="#3B2E25"
-        android:text="Repasar"
-        android:textColor="#FFFFFF"
-        android:textSize="10sp"
-        tools:layout_editor_absoluteX="62dp"
-        tools:layout_editor_absoluteY="668dp" />
-
-    <ImageView
-        android:id="@+id/imageView22"
-        android:layout_width="41dp"
-        android:layout_height="39dp"
-        android:src="@drawable/correcto22"
-        tools:layout_editor_absoluteX="45dp"
-        tools:layout_editor_absoluteY="54dp" />
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            android:id="@+id/textView41"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Progreso"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</LinearLayout>

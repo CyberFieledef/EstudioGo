@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.estudiogo.AppUnitTests" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-11-29T22:35:35.256Z" hostname="DESKTOP-1OSFM6J" time="0.08">
+  <properties/>
+  <testcase name="parser_respuesta_correcta_es_uppercase" classname="com.example.estudiogo.AppUnitTests" time="0.028"/>
+  <testcase name="flashcard_FK_a_tema_con_cascade" classname="com.example.estudiogo.AppUnitTests" time="0.001"/>
+  <testcase name="parser_flashcard_extrae_pregunta_y_respuesta" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="cuestionario_tiene_creado_en" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="usuario_tiene_email_unique" classname="com.example.estudiogo.AppUnitTests" time="0.001"/>
+  <testcase name="cuestionario_pregunta_tiene_unique_compuesto" classname="com.example.estudiogo.AppUnitTests" time="0.001"/>
+  <testcase name="hash_de_claves_distintas_es_distinto" classname="com.example.estudiogo.AppUnitTests" time="0.023"/>
+  <testcase name="bd_tiene_exactamente_9_tablas" classname="com.example.estudiogo.AppUnitTests" time="0.003"/>
+  <testcase name="tema_NO_tiene_material_id_ni_FK_a_material" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="parser_extrae_puntos_clave" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="hash_de_misma_clave_es_igual" classname="com.example.estudiogo.AppUnitTests" time="0.001"/>
+  <testcase name="parser_tema_sin_material_no_falla" classname="com.example.estudiogo.AppUnitTests" time="0.004"/>
+  <testcase name="cuaderno_tiene_cascade_delete" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="hash_es_sha256_longitud_64" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="parser_extrae_dos_temas_correctamente" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="hash_no_contiene_contrasena_original" classname="com.example.estudiogo.AppUnitTests" time="0.001"/>
+  <testcase name="banco_preguntas_check_correcta" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="usuario_tiene_username_unique" classname="com.example.estudiogo.AppUnitTests" time="0.0"/>
+  <testcase name="bd_orden_de_drop_es_correcto_9_elementos" classname="com.example.estudiogo.AppUnitTests" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

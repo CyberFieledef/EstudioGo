@@ -1,98 +1,104 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#5ACE9C">
+    android:background="#5ACE9C"
+    android:fillViewport="true">
 
-
-    <ImageView
-        android:id="@+id/imageView2"
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:alpha="0.10"
-        android:src="@drawable/cerebro"
-        tools:layout_editor_absoluteX="-116dp"
-        tools:layout_editor_absoluteY="516dp" />
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
 
-    <View
-        android:id="@+id/view"
-        android:layout_width="316dp"
-        android:layout_height="342dp"
-        android:background="@drawable/box3"
-        tools:layout_editor_absoluteX="47dp"
-        tools:layout_editor_absoluteY="286dp" />
+        <ImageView
+            android:id="@+id/imageView3"
+            android:layout_width="84dp"
+            android:layout_height="84dp"
+            android:layout_marginTop="24dp"
+            android:src="@drawable/usuario__1_" />
 
-    <Button
-        android:id="@+id/button3"
-        android:layout_width="179dp"
-        android:layout_height="49dp"
-        android:backgroundTint="#00081E"
-        android:text="Registrarme"
-        android:textColor="#F8F8F8"
-        tools:layout_editor_absoluteX="116dp"
-        tools:layout_editor_absoluteY="643dp" />
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Ingresa tus Datos Aquí"
+            android:textColor="#0F291E"
+            android:textSize="22sp"
+            android:textStyle="bold" />
 
-    <EditText
-        android:id="@+id/editTextText"
-        android:layout_width="210dp"
-        android:layout_height="54dp"
-        android:ems="10"
-        android:inputType="text"
-        android:text="Nombre"
-        android:textSize="18sp"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="329dp" />
+        <EditText
+            android:id="@+id/editTextText"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/box4"
+            android:hint="Nombre"
+            android:inputType="textPersonName"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0F291E"
+            android:textColorHint="#557766" />
 
-    <EditText
-        android:id="@+id/editTextText2"
-        android:layout_width="210dp"
-        android:layout_height="51dp"
-        android:ems="10"
-        android:inputType="text"
-        android:text="Apellidos"
-        android:textSize="18sp"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="406dp" />
+        <EditText
+            android:id="@+id/editTextText2"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/box4"
+            android:hint="Apellidos"
+            android:inputType="textPersonName"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0F291E"
+            android:textColorHint="#557766" />
 
-    <EditText
-        android:id="@+id/editTextTextEmailAddress2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="textEmailAddress"
-        android:text="Correso Electronico"
-        android:textSize="18sp"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="479dp" />
+        <EditText
+            android:id="@+id/editTextTextEmailAddress2"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/box4"
+            android:hint="Correo Electrónico"
+            android:inputType="textEmailAddress"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0F291E"
+            android:textColorHint="#557766" />
 
-    <EditText
-        android:id="@+id/editTextNumberPassword2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="numberPassword"
-        android:text="Contraseña"
-        tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="544dp" />
+        <EditText
+            android:id="@+id/editTextNumberPassword2"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/box4"
+            android:hint="Contraseña"
+            android:inputType="textPassword"
+            android:paddingHorizontal="16dp"
+            android:textColor="#0F291E"
+            android:textColorHint="#557766" />
 
-    <TextView
-        android:id="@+id/textView6"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Ingresa tus Datos Aquí"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        tools:layout_editor_absoluteX="83dp"
-        tools:layout_editor_absoluteY="234dp" />
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="220dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="#000820"
+            android:text="Registrarme"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
 
-    <ImageView
-        android:id="@+id/imageView3"
-        android:layout_width="103dp"
-        android:layout_height="140dp"
-        android:src="@drawable/smartphone"
-        tools:layout_editor_absoluteX="154dp"
-        tools:layout_editor_absoluteY="94dp" />
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            android:id="@+id/tvVolverLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"
+            android:text="Ya tengo cuenta, volver"
+            android:textColor="#0F291E"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
